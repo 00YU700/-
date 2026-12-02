@@ -1,0 +1,8 @@
+Book 101 CPP 5 4 Lippman
+Book 102 math 3 3 Cormen
+Book 103 DataStructure 4 3 YanWeimin
+Book 104 OperatingSystem 3 3 Tanenbaum
+Magazine 201 geo 10 10 12 2026-12
+Magazine 202 data 8 8 5 2026-11
+EBook 301 CSAPP 2 2 PDF 25.5
+EBook 302 Python 4 4 EPUB 15.0
